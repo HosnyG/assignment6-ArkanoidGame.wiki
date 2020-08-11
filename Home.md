@@ -15,13 +15,13 @@ We will extend the game to support an opening Menu-screen, which will allow us t
  <img width="400" height="300" src="https://user-images.githubusercontent.com/69496372/89889644-a96bf700-dbda-11ea-9991-6d68ba124936.png">
 
 ## Easy Levels-Set
-<img width="1300" height="400" src="https://user-images.githubusercontent.com/69496372/89891170-42037680-dbdd-11ea-93c7-8bbdf176679e.png">
+<img width="1500" height="400" src="https://user-images.githubusercontent.com/69496372/89891170-42037680-dbdd-11ea-93c7-8bbdf176679e.png">
 
 ## Hard Levels-Set
-<img width="1300" height="400" src="https://user-images.githubusercontent.com/69496372/89891173-43cd3a00-dbdd-11ea-8790-27c724cbe8a1.png">
+<img width="1500" height="400" src="https://user-images.githubusercontent.com/69496372/89891173-43cd3a00-dbdd-11ea-8790-27c724cbe8a1.png">
 
 ## Super Mario Levels-Set
-<img width="1300" height="400" src="https://user-images.githubusercontent.com/69496372/89891186-492a8480-dbdd-11ea-9dad-fd513fda3378.png">
+<img width="1500" height="400" src="https://user-images.githubusercontent.com/69496372/89891186-492a8480-dbdd-11ea-9dad-fd513fda3378.png">
 
 ## El-Clasico Levels-Set
-<img width="1300" height="400" src="https://user-images.githubusercontent.com/69496372/89891187-4a5bb180-dbdd-11ea-9f3a-b6ec9ce175bc.png">
+<img width="1500" height="400" src="https://user-images.githubusercontent.com/69496372/89891187-4a5bb180-dbdd-11ea-9f3a-b6ec9ce175bc.png">
